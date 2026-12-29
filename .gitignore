@@ -1,0 +1,10 @@
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+__pycache__/
+*.pyc
